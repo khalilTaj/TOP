@@ -107,4 +107,28 @@ function countdown (num){
     } while (num > 0) // here we used `num > 0` cuz we need it to stop at 1
   console.log("Countdown is over!!!");
 };
-  
+
+//* guest list filter
+
+const people = [
+  "Chris",
+  "Anne",
+  "Colin",
+  "Terri",
+  "Phil",
+  "Lola",
+  "Sam",
+  "Kay",
+  "Bruce",
+];
+
+function filter (){
+  for (const person of people) { // this is used to check each indivdal value 
+    if (person ===  "Phil" || person === "Lola") {
+      console.log(`Sorry ${person} you got rejected`);
+    }
+    else {
+      console.log(`welcome to the party ${person}`)
+    }
+}
+}
