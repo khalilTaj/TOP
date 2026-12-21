@@ -148,3 +148,31 @@ for (; i < 3;) {  //! currly barctes must stay
 for (;;){ //! currly barctes must stay 
   // that is an infinite loop 
 }
+
+//* breaking out if multibale nested loops
+
+for (let i = 0; i < 3; i++) {
+
+  for (let j = 0; j < 3; j++) {
+
+    let input = prompt(`Value at coords (${i},${j})`, ''); // adding the '' is to quite the loop once there isnt' input
+  }
+}
+
+alert('Done!');
+
+//* another way to break out of nested loops 
+// here we lable the main loop so once it is broken the children will too 
+
+nestedLoop: for (let i = 0; i < 3; i++) { //! `nestedLoop` here was used as a palceholder
+
+  for (let j = 0; j < 3; j++) {
+
+    let input = prompt(`Value at coords (${i},${j})`, '');
+
+    // if an empty string or canceled, then break out of both loops
+    if (!input) break nestedLoop; // can use `continue` 
+  }
+}
+
+alert('Done!');
