@@ -94,3 +94,17 @@ do {
   }
   count++;
 } while (count <= Numb);
+
+//* countdown game
+
+let counting = "Count down at:";
+let num = 10;
+
+function countdown (num){
+  do { // where "do" will keep doing the following stuff untill the while condistion is met
+    console.log(`${counting} is ${num}`);
+    num = num - 1
+    } while (num > 0) // here we used `num > 0` cuz we need it to stop at 1
+  console.log("Countdown is over!!!");
+};
+  
