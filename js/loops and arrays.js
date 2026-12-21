@@ -132,3 +132,19 @@ function filter (){
     }
 }
 }
+
+//* short form of the `for` statment
+
+let i = 0; // we have i already declared and assigned
+
+for (; i < 3; i++) { // no need for "begin" //! currly barctes must stay 
+  alert( i );
+}
+
+for (; i < 3;) {  //! currly barctes must stay 
+  alert( i++ ); // here we added the step part in the loop itself so we leave it out in the `for()`
+}
+
+for (;;){ //! currly barctes must stay 
+  // that is an infinite loop 
+}
