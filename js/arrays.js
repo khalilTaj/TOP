@@ -31,3 +31,9 @@ console.log(Y[0][0]) // will print T
 
 Y[0].push('d') // will add an item to the end of the first array
 console.log(Y[0]) // will print new array
+
+//* to get the last value in an array you have 2 options
+
+//both of those will show the last value in the array
+console.log(X[X.length-1]) // this will work for every browser and device 
+console.log(X.at(-1)) //! this is a new feature that might not work with old systems
