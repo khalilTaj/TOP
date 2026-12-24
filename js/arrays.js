@@ -37,3 +37,27 @@ console.log(Y[0]) // will print new array
 //both of those will show the last value in the array
 console.log(X[X.length-1]) // this will work for every browser and device 
 console.log(X.at(-1)) //! this is a new feature that might not work with old systems
+
+//* adding and removing from an array
+
+let arr = ['a', 'b', 'c', 'd']
+
+arr.pop() // will remove the last value therefor here the d
+arr.push('z') // will add the d as the last value
+arr.shift() // will remove the first value which here is the a
+arr.unshift('x') // will add the first value to be x
+
+//* using .length
+
+arr.length = 3 // this here will make the array that lengt, here is it making it 3 items long
+console.log(arr) 
+
+//! do not use it to make the arry longer than what it really is which is called ghost items 
+// arr.length = 10 //! this will make ghost items and will cause issues
+// arr.length = 0 //! will clear an array
+
+//* array using new Array()
+
+let Z = new Array('a', 's', 'd') // tihs is an array
+// typicaly not used due to it being more advanced and longer to write
+let ghost = new Array(2) //! here we made an array that has the length of 2 but no items
